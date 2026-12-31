@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Full datasets (published as release assets, too large for git)
+datasets/*/train/
+datasets/*/valid/
+datasets/*/test/
+*.zip
+
+# Training output
+runs/
+yolo11*.pt
+
+# Secrets
+.env
